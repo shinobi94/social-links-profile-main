@@ -1,0 +1,108 @@
+:root {
+
+    /* Colors */
+  --primary-grey-700: hsl(0, 0%, 20%);
+  --primary-grey-800: hsl(0, 0%, 12%);
+  --primary-grey-900: hsl(0, 0%, 8%);
+  --primary-Green: hsl(75, 94%, 57%);
+  --primary-white: hsl(0, 0%, 100%);
+
+
+
+  /* - Mobile: 375px */
+  /* - Desktop: 1440px */
+  /* Font */
+  --font-size-paragraph: 14px;
+  --font-weight-light: 400;
+  --font-weight-medium: 600;
+  --font-weight-hard: 700;
+
+
+}
+
+body{
+    padding-top: 70px;
+    
+    margin: 0%;
+    background-color: var(--primary-grey-900);
+    font-family: 'Inter', sans-serif;
+    color: var(--primary-white);
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+main {
+    background-color: var(--primary-grey-800);
+    margin-bottom: auto;
+    margin-top: auto;
+    padding-bottom: 15px;
+    width: 100%;                 /* full width on small screens */
+    max-width: 370px;            /* prevents growth on large screens */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    
+}
+
+.profile-pic {
+    margin-top: 30px;
+    width: 7.5em;
+    height: 7.5em;
+    border-radius: 50%;
+}
+
+h1 {
+    
+    font-weight: var(--font-weight-hard);
+    margin-bottom: auto;
+    
+}
+.location{
+    margin-top: 20px;
+    color: var(--primary-Green);
+    font-weight: var(--font-weight-hard);
+}
+.description {
+    font-weight: var(--font-weight-light);
+
+}
+
+
+.box{
+    background-color: var(--primary-grey-700);
+    font-weight: var(--font-weight-hard);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    margin-bottom: 15px;
+    width: 80%;
+    height: 7vh;
+    border-radius: 10px;
+}
+
+
+.attribution {
+    margin-top: auto;
+    padding-top: 50px;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+
+
+@media (min-width: 800px) {
+    
+    .box:hover {
+        background-color: var(--primary-Green);
+        cursor: pointer;
+        
+    }
+ }
+
